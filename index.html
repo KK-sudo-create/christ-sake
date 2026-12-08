@@ -271,7 +271,7 @@ function show(){
     if(!pool.length)pool=EMIRATES;
     const emirate=pool[Math.floor(Math.random()*pool.length)];
     last=emirate;
-    txt.textContent='Sample: Someone from '+emirate+' just enrolled';
+    txt.textContent=' Someone from '+emirate+' just enrolled';
     if(bar)box.style.setProperty('--tb',Math.ceil(bar.getBoundingClientRect().height)+'px');
     requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('on')));
     setTimeout(()=>box.classList.remove('on'),IN+STAY);
